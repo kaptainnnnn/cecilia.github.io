@@ -1,5 +1,31 @@
 [
   {
+    "id": "adb-d48f4f41",
+    "title": "Quantifying the Trade Impact of SPS and TBTs with Product-Level Structural Gravity",
+    "url": "https://www.adb.org/publications/quantifying-trade-impact-sps-tbts",
+    "description": "Regulatory nontariff measures have become central instruments of trade, industrial, and environmental policy. Yet their trade effects remain difficult to quantify. This paper uses a multi-stage structural gravity estimation strategy to help address this challenge.",
+    "date": "2026-12-03",
+    "source": "ADB",
+    "tags": [
+      "economics",
+      "development"
+    ],
+    "featured": false
+  },
+  {
+    "id": "adb-43ab00ea",
+    "title": "Openness for Sustainability-Oriented User Innovation: Evidence from Pollution-Intensive Firms in the People’s Republic of China",
+    "url": "https://www.adb.org/publications/sustainability-oriented-user-innovation-prc",
+    "description": "This study explores sustainability-oriented user innovation and highlights that pollution-intensive firms can act as users and developers of green technologies.",
+    "date": "2026-12-02",
+    "source": "ADB",
+    "tags": [
+      "economics",
+      "development"
+    ],
+    "featured": false
+  },
+  {
     "id": "adb-91a6d05c",
     "title": "Monetary Tightening without Disinflation? Cross-Country Evidence on Heterogeneous Transmission",
     "url": "https://www.adb.org/publications/monetary-tightening-without-disinflation",
@@ -226,32 +252,6 @@
     "url": "https://www.adb.org/publications/corporate-digital-transformation-peoples-republic-china",
     "description": "This paper examines how digital transformation influences corporate environmental performance.",
     "date": "2026-06-29",
-    "source": "ADB",
-    "tags": [
-      "economics",
-      "development"
-    ],
-    "featured": false
-  },
-  {
-    "id": "adb-db15bfd7",
-    "title": "Sustainability-Adjusted Credit Guarantee Pricing for Financing Micro, Small, and Medium-Sized Enterprises in Malaysia",
-    "url": "https://www.adb.org/publications/sustainability-credit-guarantee-pricing-msmes-malaysia",
-    "description": "This paper outlines a risk-based and sustainability-adjusted credit guarantee pricing framework for micro, small, and medium-sized enterprises (MSMEs) in Malaysia. The framework considers a firm’s financial health, environmental footprint, and macroeconomic conditions.",
-    "date": "2026-06-17",
-    "source": "ADB",
-    "tags": [
-      "economics",
-      "development"
-    ],
-    "featured": false
-  },
-  {
-    "id": "adb-144722c0",
-    "title": "The Great Reallocation Revisited: How Foreign Direct Investment Is (and Is Not) Shifting amid Heightened Geopolitical Tensions",
-    "url": "https://www.adb.org/publications/great-reallocation-revisited",
-    "description": "This paper examines how global greenfield foreign direct investment flows are evolving amid geoeconomic fragmentation.",
-    "date": "2026-06-10",
     "source": "ADB",
     "tags": [
       "economics",
