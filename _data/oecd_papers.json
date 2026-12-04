@@ -1,5 +1,44 @@
 [
   {
+    "id": "oecd-7be57431",
+    "title": "How do imports respond to external trade shocks?: Evidence on heterogeneous effects",
+    "url": "https://www.oecd.org/en/publications/how-do-imports-respond-to-external-trade-shocks_00b6e8d0-en.html",
+    "description": "Recent supply-chain disruptions and geopolitical tensions have renewed interest in import diversification and trade resilience. Using gravity-model estimates and local projections for 76 economies and 23 sectors over nearly three decades, this paper examines sectoral import responses to two complementary types of external trade shocks: estimated...",
+    "date": "2026-12-07",
+    "authors": "Steven Cassimon; Hyunjeong Hwang; Łukasz Rawdanowicz; Ying Su",
+    "series": "OECD Economics Department Working Papers",
+    "source": "OECD",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "oecd-66b5ef33",
+    "title": "Minimum capital requirements and business dynamism: New cross-country evidence",
+    "url": "https://www.oecd.org/en/publications/minimum-capital-requirements-and-business-dynamism_865c0780-en.html",
+    "description": "Drawing on a novel dataset, the paper explores the evolution of minimum capital requirements (MCRs) – which require entrepreneurs to contribute a legally specified amount of capital when incorporating a private limited liability company – and what their removal means for business dynamism. Following increases in some countries during the 1990s and...",
+    "date": "2026-12-07",
+    "authors": "Sébastien Turban; Theresa Burget; Ozan Ocal",
+    "series": "OECD Economics Department Working Papers",
+    "source": "OECD",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "oecd-3159c2de",
+    "title": "The anatomy of public sector employment: Stylised facts and policy considerations",
+    "url": "https://www.oecd.org/en/publications/the-anatomy-of-public-sector-employment_371fc385-en.html",
+    "description": "This paper provides a comparative assessment of public sector employment across OECD countries, examining its size and composition, quantifying wage differentials relative to the private sector, analysing non-wage dimensions of job quality, and evaluating workforce readiness for digital and AI-related transformations. The paper shows that observed...",
+    "date": "2026-12-07",
+    "authors": "Orsetta Causa; Young-Hyun Shin; Tomomi Tanaka",
+    "series": "OECD Economics Department Working Papers",
+    "source": "OECD",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
     "id": "oecd-1303e6d7",
     "title": "Workforce ageing and productivity: An analysis by industry characteristics",
     "url": "https://www.oecd.org/en/publications/workforce-ageing-and-productivity_69be1541-en.html",
