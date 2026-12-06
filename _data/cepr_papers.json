@@ -1,5 +1,185 @@
 [
   {
+    "id": "cepr-2c36aaa9",
+    "title": "DP22252 Polarizing Effects of Political Propaganda",
+    "url": "https://cepr.org/publications/dp22252",
+    "description": "",
+    "date": "2026-12-05",
+    "authors": "Bonomi; Tabellini",
+    "series": "CEPR Discussion Papers",
+    "source": "CEPR",
+    "type": "Discussion paper",
+    "topics": [],
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "cepr-79e6ad80",
+    "title": "DP22251 Beyond the Bars: Labor Market Valuations among Incarcerated Individuals",
+    "url": "https://cepr.org/publications/dp22251",
+    "description": "",
+    "date": "2026-12-05",
+    "authors": "Drago; Guccio; FInocchiaro Castro",
+    "series": "CEPR Discussion Papers",
+    "source": "CEPR",
+    "type": "Discussion paper",
+    "topics": [],
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "cepr-9dbd1ac9",
+    "title": "DP22249 Slum Demolitions without Rehousing: Long-run Evidence from Victorian London",
+    "url": "https://cepr.org/publications/dp22249",
+    "description": "",
+    "date": "2026-12-05",
+    "authors": "Abramitzky; Cirilo Mendoza; Maurer; Michaels; Yoresh",
+    "series": "CEPR Discussion Papers",
+    "source": "CEPR",
+    "type": "Discussion paper",
+    "topics": [],
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "cepr-e1b84b48",
+    "title": "DP22250 Who Owns Growth?",
+    "url": "https://cepr.org/publications/dp22250",
+    "description": "",
+    "date": "2026-12-04",
+    "authors": "Briglia; Luetticke; Rachel",
+    "series": "CEPR Discussion Papers",
+    "source": "CEPR",
+    "type": "Discussion paper",
+    "topics": [],
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "cepr-b704381b",
+    "title": "DP22248 Are English Premier League teams paid like bureaucrats? An incentive analysis of monetary match importance",
+    "url": "https://cepr.org/publications/dp22248",
+    "description": "",
+    "date": "2026-12-04",
+    "authors": "Cisyk; Courty; Kouhbor",
+    "series": "CEPR Discussion Papers",
+    "source": "CEPR",
+    "type": "Discussion paper",
+    "topics": [],
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "cepr-06f8bb62",
+    "title": "DP22247 Foul Play: The impact of financial incentives on aggression in sports",
+    "url": "https://cepr.org/publications/dp22247",
+    "description": "",
+    "date": "2026-12-04",
+    "authors": "Cisyk; Courty; Kouhbor",
+    "series": "CEPR Discussion Papers",
+    "source": "CEPR",
+    "type": "Discussion paper",
+    "topics": [],
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "cepr-68b27076",
+    "title": "DP22246 The Shape of Beliefs: Forecast Skewness and Treasury Bonds",
+    "url": "https://cepr.org/publications/dp22246",
+    "description": "",
+    "date": "2026-12-04",
+    "authors": "Atmaz; Bauer; Buffa; Chernov",
+    "series": "CEPR Discussion Papers",
+    "source": "CEPR",
+    "type": "Discussion paper",
+    "topics": [],
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "cepr-89580f8f",
+    "title": "DP22245 Relationships and Responsibility",
+    "url": "https://cepr.org/publications/dp22245",
+    "description": "",
+    "date": "2026-12-04",
+    "authors": "Boudreau; Cajal-Grossi; Can; Macchiavello",
+    "series": "CEPR Discussion Papers",
+    "source": "CEPR",
+    "type": "Discussion paper",
+    "topics": [],
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "cepr-bb9f1251",
+    "title": "DP22244 Farms, Forests and Cities: Structural Transformation of Land and the Carbon Balance",
+    "url": "https://cepr.org/publications/dp22244",
+    "description": "",
+    "date": "2026-12-04",
+    "authors": "Coeurdacier; Gaubert; Henry",
+    "series": "CEPR Discussion Papers",
+    "source": "CEPR",
+    "type": "Discussion paper",
+    "topics": [],
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "cepr-b7bf68e9",
+    "title": "DP22243 Too Big to Bind? China’s Rise and the Fragility of Trade Cooperation",
+    "url": "https://cepr.org/publications/dp22243",
+    "description": "",
+    "date": "2026-12-04",
+    "authors": "Lashkaripour",
+    "series": "CEPR Discussion Papers",
+    "source": "CEPR",
+    "type": "Discussion paper",
+    "topics": [],
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "cepr-0f62f39c",
+    "title": "DP22242 Tickets as Gifts: Rationing, Resale, and Welfare",
+    "url": "https://cepr.org/publications/dp22242",
+    "description": "",
+    "date": "2026-12-04",
+    "authors": "Courty",
+    "series": "CEPR Discussion Papers",
+    "source": "CEPR",
+    "type": "Discussion paper",
+    "topics": [],
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "cepr-cfc746ad",
+    "title": "DP22241 The Intrinsic Valuation of Biodiversity Loss",
+    "url": "https://cepr.org/publications/dp22241",
+    "description": "",
+    "date": "2026-12-03",
+    "authors": "Bilal; Pinardon-Touati; Walsh",
+    "series": "CEPR Discussion Papers",
+    "source": "CEPR",
+    "type": "Discussion paper",
+    "topics": [],
+    "tags": [
+      "economics"
+    ]
+  },
+  {
     "id": "cepr-8d86b46e",
     "title": "DP22223 The International Transmission of Commodity Supply Shocks and Inflation: High-Frequency Evidence from Interwar Futures Markets",
     "url": "https://cepr.org/publications/dp22223",
