@@ -13,6 +13,19 @@
     "featured": false
   },
   {
+    "id": "adb-23cf954f",
+    "title": "Industrial Policy and Critical Minerals: Trade and Investment Dynamics in Asia and the Pacific",
+    "url": "https://www.adb.org/publications/industrial-policy-critical-minerals-asia-pacific",
+    "description": "Economies in Asia and the Pacific are reshaping critical-mineral supply chains. This paper draws on new evidence to look at how policies can help turn resource endowments into competitive midstream and downstream capacity.",
+    "date": "2026-12-02",
+    "source": "ADB",
+    "tags": [
+      "economics",
+      "development"
+    ],
+    "featured": false
+  },
+  {
     "id": "adb-43ab00ea",
     "title": "Openness for Sustainability-Oriented User Innovation: Evidence from Pollution-Intensive Firms in the People’s Republic of China",
     "url": "https://www.adb.org/publications/sustainability-oriented-user-innovation-prc",
@@ -239,19 +252,6 @@
     "url": "https://www.adb.org/publications/economic-policy-uncertainty-carbon-emissions",
     "description": "This paper estimates how economic policy uncertainty affects carbon emissions by analyzing data from 13 emerging market economies for the period 1990–2023.",
     "date": "2026-07-07",
-    "source": "ADB",
-    "tags": [
-      "economics",
-      "development"
-    ],
-    "featured": false
-  },
-  {
-    "id": "adb-658b4b38",
-    "title": "Corporate Digital Transformation and Environmental Performance: Evidence from the People’s Republic of China",
-    "url": "https://www.adb.org/publications/corporate-digital-transformation-peoples-republic-china",
-    "description": "This paper examines how digital transformation influences corporate environmental performance.",
-    "date": "2026-06-29",
     "source": "ADB",
     "tags": [
       "economics",
