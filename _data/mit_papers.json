@@ -1,11 +1,21 @@
 [
   {
+    "title": "Multidimensional Signaling and the Rise of Cultural Politics",
+    "authors": "Daron Acemoglu, Georgy Egorov, and Konstantin Sonin",
+    "date": "December 2026",
+    "year": 2026,
+    "month": 12,
+    "pdf_url": "https://economics.mit.edu/sites/default/files/2026-12/Multidimensional%20Signaling%20and%20the%20Rise%20of%20Cultural%20Politics%2012-8-26.pdf",
+    "faculty": "Daron Acemoglu",
+    "faculty_slug": "daron-acemoglu"
+  },
+  {
     "title": "In Heels and Backwards: The Economic Cost of Women Doing More for Less",
     "authors": "David Autor, Simen Markussen, Martin Nybom, Pascual Restrepo, Knut Røed and Anna Salomons",
     "date": "December 2026",
     "year": 2026,
     "month": 12,
-    "pdf_url": "https://economics.mit.edu/sites/default/files/2026-12/2026-InHeels-and-Backwards-Full-Version-20261207-compatible.pdf",
+    "pdf_url": "https://economics.mit.edu/sites/default/files/2026-12/2026-InHeels-and-Backwards-Full-Version-20261207_0.pdf",
     "faculty": "David H. Autor",
     "faculty_slug": "david-h-autor"
   },
@@ -188,16 +198,6 @@
     "pdf_url": "https://economics.mit.edu/sites/default/files/2026-02/Synthetic%20Controls%20for%20Experimental%20Design%20Feb%202026%20supplementary%20appendix.pdf",
     "faculty": "Alberto Abadie",
     "faculty_slug": "alberto-abadie"
-  },
-  {
-    "title": "Multidimensional Signaling and the Rise of Cultural Politics",
-    "authors": "Daron Acemoglu, Georgy Egorov, and Konstantin Sonin",
-    "date": "February 2026",
-    "year": 2026,
-    "month": 2,
-    "pdf_url": "https://economics.mit.edu/sites/default/files/2026-02/Multidimensional%20Signaling%20and%20the%20Rise%20of%20Cultural%20Politics_02_20_26.pdf",
-    "faculty": "Daron Acemoglu",
-    "faculty_slug": "daron-acemoglu"
   },
   {
     "title": "Screening with Persuasion",

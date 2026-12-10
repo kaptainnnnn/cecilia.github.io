@@ -1,5 +1,18 @@
 [
   {
+    "id": "adb-98c95ec9",
+    "title": "How Does Gender Matter for Education Technology? Evidence from Randomized Access to Technology and Remote Tutoring for Out-of-School Children",
+    "url": "https://www.adb.org/publications/gender-matter-education-technology",
+    "description": "This paper shares findings from a randomized controlled trial that provided educational tablets and remote tutoring to children in Bangladesh who had left primary school early.",
+    "date": "2026-12-10",
+    "source": "ADB",
+    "tags": [
+      "economics",
+      "development"
+    ],
+    "featured": false
+  },
+  {
     "id": "adb-d48f4f41",
     "title": "Quantifying the Trade Impact of SPS and TBTs with Product-Level Structural Gravity",
     "url": "https://www.adb.org/publications/quantifying-trade-impact-sps-tbts",
@@ -239,19 +252,6 @@
     "url": "https://www.adb.org/publications/digital-services-trade-peoples-republic-china",
     "description": "This paper examines the drivers of digital services trade in the People’s Republic of China and the role of regulatory reforms in shaping services competitiveness.",
     "date": "2026-07-09",
-    "source": "ADB",
-    "tags": [
-      "economics",
-      "development"
-    ],
-    "featured": false
-  },
-  {
-    "id": "adb-b8a27f6a",
-    "title": "Economic Policy Uncertainty and Carbon Emissions in Emerging Markets",
-    "url": "https://www.adb.org/publications/economic-policy-uncertainty-carbon-emissions",
-    "description": "This paper estimates how economic policy uncertainty affects carbon emissions by analyzing data from 13 emerging market economies for the period 1990–2023.",
-    "date": "2026-07-07",
     "source": "ADB",
     "tags": [
       "economics",
