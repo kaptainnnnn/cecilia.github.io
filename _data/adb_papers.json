@@ -1,5 +1,18 @@
 [
   {
+    "id": "adb-1b5e89f6",
+    "title": "Port Authorities and Supply Chain Efficiency: A Case Study of Jawaharlal Nehru Port",
+    "url": "https://www.adb.org/publications/port-authorities-supply-chain-sufficiency-jnpt",
+    "description": "This paper examines the role of port authorities in coordinating efficiency improvements across maritime supply chains using Jawaharlal Nehru Port as a case study.",
+    "date": "2026-12-11",
+    "source": "ADB",
+    "tags": [
+      "economics",
+      "development"
+    ],
+    "featured": false
+  },
+  {
     "id": "adb-98c95ec9",
     "title": "How Does Gender Matter for Education Technology? Evidence from Randomized Access to Technology and Remote Tutoring for Out-of-School Children",
     "url": "https://www.adb.org/publications/gender-matter-education-technology",
@@ -239,19 +252,6 @@
     "url": "https://www.adb.org/publications/business-climate-economic-complexity-performance-provincial-viet-nam",
     "description": "This paper investigates how subnational institutions impact the manufacturing sector in Viet Nam, comparing foreign-invested and domestic firms.",
     "date": "2026-07-13",
-    "source": "ADB",
-    "tags": [
-      "economics",
-      "development"
-    ],
-    "featured": false
-  },
-  {
-    "id": "adb-b67c2934",
-    "title": "Enhancing Digital Services Trade: The Case of the People's Republic of China",
-    "url": "https://www.adb.org/publications/digital-services-trade-peoples-republic-china",
-    "description": "This paper examines the drivers of digital services trade in the People’s Republic of China and the role of regulatory reforms in shaping services competitiveness.",
-    "date": "2026-07-09",
     "source": "ADB",
     "tags": [
       "economics",
