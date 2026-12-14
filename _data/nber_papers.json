@@ -325,6 +325,487 @@
     ]
   },
   {
+    "id": "nber-63801e3c",
+    "title": "The Center of the World Economy: Past, Present, and Future",
+    "url": "https://www.nber.org/papers/w36105",
+    "description": "Where is the center of the world economy, and how has it moved? This paper computes the geographic centers of world output, population and land on the sphere, distinguishing the center of mass, the Frchet mean and the geodesic median, and adds a transport-cost center, the Weber point on a landsea...",
+    "date": "2026-12",
+    "authors": "Jeffrey D. Sachs",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-966103c2",
+    "title": "Optimal Dose Stretching Under Vaccine Supply Constraints",
+    "url": "https://www.nber.org/papers/w36111",
+    "description": "The urgency to quell an epidemic by vaccinating a large population as quickly as possible can lead to shortages, which can be alleviated with fractional doses. Using a tractable model capturing the essence of more complex epidemiological studies, we show how the optimal dose varies with the scarcity...",
+    "date": "2026-12",
+    "authors": "Michael Kremer, Christopher M. Snyder & Witold Więcek",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-01075527",
+    "title": "Early Childhood Programs Change Test Scores but Do They Change Brain Activity?",
+    "url": "https://www.nber.org/papers/w36113",
+    "description": "Early childhood programs impact test scores, but do they also affect brain activity, and how do these neural changes impact future skills? To study these questions, we use a field experiment that randomized children to preschool or to a control group for one year. Following the intervention, we...",
+    "date": "2026-12",
+    "authors": "Karen J. Ye, Anya Samek, Keith Yoder, Jean Decety, Ali Hortaçsu & John A. List",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-7d166af9",
+    "title": "The [Christmas]times They Are A-Changin’",
+    "url": "https://www.nber.org/papers/w36112",
+    "description": "We examine time use around Christmas using data from Poland (2003, 2023) and the U.S. (2003-07, 2021-25), the only countries whose data make this research possible. In both professedly religious countries little time was spent recently in religious activities during Christmas Week, 16 minutes/day in...",
+    "date": "2026-12",
+    "authors": "Michał Myck & Daniel S. Hamermesh",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-cb0b04ca",
+    "title": "How Do Venture Capitalists Make Decisions? Ten Years Later",
+    "url": "https://www.nber.org/papers/w36114",
+    "description": "We survey 1,234 institutional venture capitalists (VCs) at 1,076 firms in 2026 and compare their answers to those of the 885 institutional VCs at 681 firms we surveyed in 2016. Using the framework in Kaplan and Strmberg (2001), we examine how VCs practices in pre-investment screening, structuring...",
+    "date": "2026-12",
+    "authors": "Paul Gompers, Will Gornall, Steven N. Kaplan & Ilya A. Strebulaev",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-dac549da",
+    "title": "Public Paid Leave and Private Benefits: Evidence on Crowd-Out and Welfare",
+    "url": "https://www.nber.org/papers/w36115",
+    "description": "The United States is one of the few high-income countries without a national paid leave program. Since 2017, ten U.S. states and the District of Columbia have enacted paid family and medical leave (PFML) programs, financed through payroll taxes. Do firms adjust their fringe benefits when such social...",
+    "date": "2026-12",
+    "authors": "Johanna Catherine Maclean, Stefan Pichler & Nicolas R. Ziebarth",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-c3645a8c",
+    "title": "Human Capital Circulation among Israelis: Evidence from LinkedIn",
+    "url": "https://www.nber.org/papers/w36116",
+    "description": "As skilled emigration from Israel rises, we examine how Israelis attachments to Israel changed from 2015 to 2024. Using LinkedIn employment and education histories for about 1.16 million Israeli-classified profiles, we track new work and study starts in Israel and abroad. Among Israelis active...",
+    "date": "2026-12",
+    "authors": "Itai Ater, Paul Gompers, Zak Hirsch & Jonah Weiniger",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-ef1278be",
+    "title": "Rare Earth Supply Chains: Predatory Pricing for Strategic Dominance",
+    "url": "https://www.nber.org/papers/w36117",
+    "description": "Rare earth elements are critical inputs for high-technology industries, yet their global supply chain, particularly in the refining stage, is dominated by China. We develop a quantitative multi-country general equilibrium model with three vertically linked sectors (mining, refining, and advanced...",
+    "date": "2026-12",
+    "authors": "Jaedo Choi, Nitya Pandalai-Nayar & Hiroshi Toma",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-198b8b77",
+    "title": "Coworkers and Careers: Workplace Skill Composition and the Upward Mobility of Non-College Workers",
+    "url": "https://www.nber.org/papers/w36118",
+    "description": "Coworkers and Careers: Workplace Skill Composition and the Upward Mobility of Non-College Workers",
+    "date": "2026-12",
+    "authors": "Francis M. Dillon, Edward L. Glaeser & William R. Kerr",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-72e50f0b",
+    "title": "The What and How of Measuring Digital Platform Work",
+    "url": "https://www.nber.org/papers/w36120",
+    "description": "The rapid expansion of digital technologies and online platforms has transformed labor markets, creating new forms of digitally mediated work commonly described as digital platform employment (DPE). Despite growing scholarly, policy, and public interest in platform work, there remains no widely...",
+    "date": "2026-12",
+    "authors": "Anne Polivka",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-e16d9740",
+    "title": "Structural Transformation of Land and the Carbon Balance",
+    "url": "https://www.nber.org/papers/w36119",
+    "description": "Structural transformation reallocates not only labor but also land, across agriculture, cities, and forests. This reshapes the carbon balance of the economy. We develop a quantitative spatial model in which agriculture, cities, and forestry compete for land, and calibrate it to newly assembled data...",
+    "date": "2026-12",
+    "authors": "Nicolas Coeurdacier, Cécile Gaubert & Emeric Henry",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-b32a4a23",
+    "title": "Beyond Beliefs: Experimental Evidence on Follow-Through Frictions at School Transitions",
+    "url": "https://www.nber.org/papers/w36121",
+    "description": "Beyond Beliefs: Experimental Evidence on Follow-Through Frictions at School Transitions",
+    "date": "2026-12",
+    "authors": "Carla Coccia, Eric V. Edmonds, Martina Jakob & Mauricio Romero",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-28704007",
+    "title": "Aggregating the Effect of Bank Credit Supply Shocks on Firms",
+    "url": "https://www.nber.org/papers/w36122",
+    "description": "A body of compelling evidence shows that reductions in bank credit supply to corporate customers lead to declines in employment and credit at affected firms. I characterize the aggregate implications of these cross-sectional effects. I aggregate these effects using a model that connects firm-level,...",
+    "date": "2026-12",
+    "authors": "Juan Herreño",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-28593db9",
+    "title": "In Heels and Backwards: The Economic Cost of Women Doing More for Less",
+    "url": "https://www.nber.org/papers/w36123",
+    "description": "Canonical models of gender misallocation predict women will be positively selected in occupations where barriers are high but negatively selected where barriers are low. Instead, Norwegian and Swedish data on cognitive ability, measured from male relatives' military conscription tests, show that...",
+    "date": "2026-12",
+    "authors": "David Autor, Simen Markussen, Martin Nybom, Pascual Restrepo, Knut Røed & Anna M. Salomons",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-0000f541",
+    "title": "Gender Views: A Mission Impossible for Women and a Restricted Path for Men",
+    "url": "https://www.nber.org/papers/w36124",
+    "description": "We introduce a framework for measuring beliefs about how society views women and men who engage in several career-advancing behaviors, such as being confident, competitive, or a leader, negotiating, and self-promoting. For each behavior, we elicit whether people expect a woman and a man to be...",
+    "date": "2026-12",
+    "authors": "Joshua T. Dean, Christine L. Exley, David Klinowski, Muriel Niederle & Heather Sarsons",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-2f689bf3",
+    "title": "Cross-asset Risk Allocation of Dealer Banks",
+    "url": "https://www.nber.org/papers/w36125",
+    "description": "We study the interrelation between trading desk risk limits and asset market dynam- ics across multiple asset classes. We first show that desk limits respond endogenously to risk-adjusted intermediation income. We then document significant spillovers between the limits of different asset classes,...",
+    "date": "2026-12",
+    "authors": "Falk Bräuning, Wenxin Du & Hillary Stein",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-072bb228",
+    "title": "Unconditional Transfers, Food Security, and Newborn Health",
+    "url": "https://www.nber.org/papers/w36138",
+    "description": "This paper assesses the impact of an unconditional, restricted-use transfer program implemented in Uruguay on newborn health outcomes. We estimate the effect on birth weight and the incidence of low birth weight among women whose household was enrolled in the program at conception or at birth. For...",
+    "date": "2026-12",
+    "authors": "Pablo Blanchard, Noemí Katzkowicz & Victor Lavy",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-094ea6c0",
+    "title": "The H-1B Wage Gap and the Bonus Bias",
+    "url": "https://www.nber.org/papers/w36141",
+    "description": "The salaries of newly hired H-1B workers are about 17 percent lower than the earnings of comparable natives. The estimate compares administrative data on base pay of H-1B workers with survey data on native earnings that typically include bonuses. It has been argued that much of the wage gap may...",
+    "date": "2026-12",
+    "authors": "George J. Borjas",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-f5fce7ed",
+    "title": "Coverage Without Capacity? Doula Supply and the Effectiveness of Medicaid Doula Coverage Policies",
+    "url": "https://www.nber.org/papers/w36142",
+    "description": "Coverage Without Capacity? Doula Supply and the Effectiveness of Medicaid Doula Coverage Policies",
+    "date": "2026-12",
+    "authors": "Sara Markowitz",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-b65bf2c8",
+    "title": "Finance and the Politics of Corporate Externalities",
+    "url": "https://www.nber.org/papers/w36143",
+    "description": "Can financial markets help address corporate externalities when the rules under which firms operate are themselves shaped by politics? Much of the finance literature studies how investors influence corporate externalities through capital allocation and corporate governance, taking these rules as...",
+    "date": "2026-12",
+    "authors": "Nadya Malenko",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-1cd9b95b",
+    "title": "The Labor Market Returns to College Grades",
+    "url": "https://www.nber.org/papers/w36140",
+    "description": "How strong is the association between college grades and early-career labor market outcomes? We link course-level grades for graduates of Texas public universities to earnings data and estimate a set of descriptive relationships. Higher GPAs are strongly associated with higher first-year earnings,...",
+    "date": "2026-12",
+    "authors": "Kennedy Johnston & Jonathan Meer",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-8122ccc2",
+    "title": "Non-Parametric Identification of Demand Using Variation in Product Availability",
+    "url": "https://www.nber.org/papers/w36139",
+    "description": "Without micro data, non-parametric identification of multi-product demand typically relies on instruments for all prices and quantities. Micro data can eliminate the need for quantity instruments, but existing results require rich variation driven by at least as many observed consumer attributes as...",
+    "date": "2026-12",
+    "authors": "Adam Dearing",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-a3be5982",
+    "title": "Occupational Income Scores for the U.S. Full-Count Censuses, 1850-1950: Construction and Validation",
+    "url": "https://www.nber.org/papers/w36144",
+    "description": "Occupational Income Scores for the U.S. Full-Count Censuses, 1850-1950: Construction and Validation",
+    "date": "2026-12",
+    "authors": "Joseph P. Ferrie",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-b1078ff0",
+    "title": "Homeownership and the Cost of Living",
+    "url": "https://www.nber.org/papers/w36145",
+    "description": "How should price indices treat durable goods like housing, which are debt-financed, held for years, and resold? The U.S. Consumer Price Index equates owner costs with rental costs, which is correct if households are always indifferent between owning and renting. The substantial divergence of rents...",
+    "date": "2026-12",
+    "authors": "Gabriel Chodorow-Reich, Edward L. Glaeser, Xavier Jaravel & Avi Lipton",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-54e41f9f",
+    "title": "How the Great Recession Shaped U.S. Fertility Rates",
+    "url": "https://www.nber.org/papers/w36133",
+    "description": "This paper investigates how the Great Recession contributed to the decline in U.S. birth rates after 2007. Leveraging variation in the recessions severity across commuting zones, we find that a deeper recession explains around one-quarter of the decline in U.S. birth rates between 2007 and 2019,...",
+    "date": "2026-12",
+    "authors": "Geer Ang, Martha Bailey & Lisa Dettling",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-a7680c75",
+    "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence",
+    "url": "https://www.nber.org/papers/w36146",
+    "description": "Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects on student learning remain uncertain. We provide the first nationwide evidence on the effects of school district adoption of teacher-facing AI platforms on student achievement. Using newly...",
+    "date": "2026-12",
+    "authors": "Christopher Campos, Eric Chyn, Ryan Lee & John Singleton",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-3fa4f1d7",
+    "title": "Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement",
+    "url": "https://www.nber.org/papers/w36129",
+    "description": "Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement",
+    "date": "2026-12",
+    "authors": "Ryan E. Kessler & Dmitry Taubinsky",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-2ab90c4a",
+    "title": "Majority Voting with Multidimensional Single-Crossing Preferences",
+    "url": "https://www.nber.org/papers/w36130",
+    "description": "With one characteristic, single-crossing preferences make the median voter decisive. With several, majorities can cycle even with single-crossing in each. A supermajority protects a types ideal policy exactly when the voters weakly below that type in every characteristic, and those weakly above, can...",
+    "date": "2026-12",
+    "authors": "Joshua S. Gans",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-d2ea9e5e",
+    "title": "Mixed-Frequency Considerations for Functional VARs",
+    "url": "https://www.nber.org/papers/w36131",
+    "description": "We extend the functional vector autoregression (fVAR), which models cross-sectional densities jointly with macroeconomic aggregates, to a mixed-frequency setting via state-space methods and distinguish two sources of information loss: low-frequency sampling of the cross-section, and observation of...",
+    "date": "2026-12",
+    "authors": "Stephanie Ettmeier, Chi Hyun Kim & Frank Schorfheide",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-d530b5c6",
+    "title": "Geographic Funding Risk and Market Power in Deposit Markets",
+    "url": "https://www.nber.org/papers/w36126",
+    "description": "We develop a spatial model to study how banks geographic footprints shape deposit pricing. In the model, deposit spreads reflect both markups and risk premia from undiversified geographic funding risk. We discipline the model with rich micro data and find sizable risk premia, especially in small...",
+    "date": "2026-12",
+    "authors": "Juan Martin Morelli, Matias Moretti & Venky Venkateswaran",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-9440133f",
+    "title": "The Shape of Beliefs: Forecast Skewness and Treasury Bonds",
+    "url": "https://www.nber.org/papers/w36127",
+    "description": "We study how asymmetry in the cross-section of investor beliefs affects Treasury prices and risk premia. Survey forecasts reveal substantial variation in skewness, largely independent of consensus and disagreement. We develop a dynamic equilibrium model in which the mean, variance, and skewness of...",
+    "date": "2026-12",
+    "authors": "Adem Atmaz, Michael D. Bauer, Andrea M. Buffa & Mikhail Chernov",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-b0d1bc83",
+    "title": "The Effects of Exposure to Waterborne Lead on AFQT Scores",
+    "url": "https://www.nber.org/papers/w36128",
+    "description": "Lead pipes are much more likely to contaminate drinking water at both very high (low acidity) and very low (high acidity) levels of pH. We exploit differences in water chemistry across cities with historical lead piping to identify the causal effects of waterborne lead exposure on cognitive ability....",
+    "date": "2026-12",
+    "authors": "Joseph P. Ferrie, Bhashkar Mazumder & Karl Schulze",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-ae0a1046",
+    "title": "Working from Home: Heterogeneous Gains and the Role of Managers",
+    "url": "https://www.nber.org/papers/w36132",
+    "description": "Evidence on how working from home (WFH) affects productivity is strikingly mixed. Using administrative data from a setting where workers rotate exogenously between home and office and an algorithm assigns tasks, we estimate the average and distributional effects of WFH. WFH reduces absenteeism and,...",
+    "date": "2026-12",
+    "authors": "Alessandra Fenizia & Tom Kirchmaier",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-518f99e9",
+    "title": "Do Recreational Marijuana Laws Ignite Youth Vaping?",
+    "url": "https://www.nber.org/papers/w36134",
+    "description": "Recreational marijuana laws (RMLs) legalize marijuana access for adults while adolescents remain prohibited from purchasing the product, raising an important question about how adult-use legalization affects underage consumers and related substance markets. Using 20152023 State Youth Risk Behavior...",
+    "date": "2026-12",
+    "authors": "Joaquin Arellanes, Anthony Chuo, Dhaval M. Dave & Joseph J. Sabia",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-ac4a8dd4",
+    "title": "Him Too? Analyzing the Effects of Epstein Connections",
+    "url": "https://www.nber.org/papers/w36135",
+    "description": "Who benefits from elite connections? We use the Epstein Files to reconstruct contacts between Jeffrey Epstein and directors of U.S. public companies. Firms with connected directors experience more misconduct incidents. Misconduct rises after a director's first contact, within firms and within...",
+    "date": "2026-12",
+    "authors": "Marina Gertsberg, Michaela Pagel & Ekaterina Volkova",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-9b8cf5e7",
+    "title": "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?",
+    "url": "https://www.nber.org/papers/w36136",
+    "description": "AI can automate some components of a job but not all, leaving workers to decide what to delegate. We develop a theory of partial automation. Who wins depends not on how much of a job is automated but on which components are. Automating core components, where the return to job-specific skill is...",
+    "date": "2026-12",
+    "authors": "Tianyu Fan & Pascual Restrepo",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-cac32a97",
+    "title": "The Labor Market Costs of Mental Health: Evidence from Depression, Anxiety, and Self-harm",
+    "url": "https://www.nber.org/papers/w36137",
+    "description": "The Labor Market Costs of Mental Health: Evidence from Depression, Anxiety, and Self-harm",
+    "date": "2026-12",
+    "authors": "Emily Cuddy, Ronja Helénsdotter, Elisa Jácome & Asenat Mantovani",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
     "id": "nber-7e4564fa",
     "title": "Fixed/Floating Interest Rate Parity",
     "url": "https://www.nber.org/papers/w35977",
