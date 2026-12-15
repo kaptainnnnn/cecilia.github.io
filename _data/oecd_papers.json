@@ -1,5 +1,31 @@
 [
   {
+    "id": "oecd-3f2fe2dd",
+    "title": "Monetary policy, uncertainty and corporate borrowing costs",
+    "url": "https://www.oecd.org/en/publications/monetary-policy-uncertainty-and-corporate-borrowing-costs_cead56c8-en.html",
+    "description": "This paper constructs harmonised series of monetary policy shocks and monetary policy uncertainty across five jurisdictions (Euro area, India, Japan, United Kingdom, and United States). Using corporate bond and syndicated loan data, it examines how monetary policy shocks affect firms’ borrowing costs, how monetary policy uncertainty influences...",
+    "date": "2026-12-17",
+    "authors": "Basile Dubois; Tobias Kruse; Mauro Pisu",
+    "series": "OECD Economics Department Working Papers",
+    "source": "OECD",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "oecd-7c89e5ab",
+    "title": "Internal migration and intergenerational mobility in Korea",
+    "url": "https://www.oecd.org/en/publications/internal-migration-and-intergenerational-mobility-in-korea_7e43f21c-en.html",
+    "description": "This paper examines how internal migration shapes intergenerational income mobility in Korea amid rising spatial inequality and demographic imbalance. Using longitudinal data from the Korean Labour and Income Panel Study (KLIPS), it estimates intergenerational earnings elasticity (IGE) and rank-rank slopes (RRS) to assess persistence in economic...",
+    "date": "2026-12-17",
+    "authors": "Volker Ziemann; Min-Su Chung; Dahye Lee",
+    "series": "OECD Economics Department Working Papers",
+    "source": "OECD",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
     "id": "oecd-7be57431",
     "title": "How do imports respond to external trade shocks?: Evidence on heterogeneous effects",
     "url": "https://www.oecd.org/en/publications/how-do-imports-respond-to-external-trade-shocks_00b6e8d0-en.html",
