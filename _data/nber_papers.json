@@ -806,6 +806,266 @@
     ]
   },
   {
+    "id": "nber-06b78235",
+    "title": "An Automated Pipeline for Building Family Trees from Scanned Chinese Genealogies",
+    "url": "https://www.nber.org/papers/w36156",
+    "description": "Chinese genealogies are among the longest continuous records of families available for any historical population. Although tens of thousands of these books survive, many covering fifteen or twenty generations, only a small fraction have been used in quantitative research. The challenge is not simply...",
+    "date": "2026-12",
+    "authors": "Yue Yu, Carol H. Shiue & Wolfgang Keller",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-5f00fb90",
+    "title": "Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship",
+    "url": "https://www.nber.org/papers/w36158",
+    "description": "Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship",
+    "date": "2026-12",
+    "authors": "Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, Owen M. Zidar & Eric Zwick",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-789e238a",
+    "title": "Numerators and Denominators: The Return to Work and the Labor Supply Elasticities of Unmarried Mothers",
+    "url": "https://www.nber.org/papers/w36157",
+    "description": "Numerators and Denominators: The Return to Work and the Labor Supply Elasticities of Unmarried Mothers",
+    "date": "2026-12",
+    "authors": "Jacob Bastian",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-dda01c48",
+    "title": "A Theory of Complexity Aversion",
+    "url": "https://www.nber.org/papers/w36160",
+    "description": "This paper proposes a tractable model of complexity aversion. The key ingredient is first-order complexity aversion: when people know they are making a mistake because the situation is complex, they experience dreada utility loss proportional to the expected size of the error in their action. This...",
+    "date": "2026-12",
+    "authors": "Xavier Gabaix",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-40e76eca",
+    "title": "An Experimental Evaluation of Messaging Interventions to Improve Student Attendance and Achievement in a National Charter School Network",
+    "url": "https://www.nber.org/papers/w36159",
+    "description": "An Experimental Evaluation of Messaging Interventions to Improve Student Attendance and Achievement in a National Charter School Network",
+    "date": "2026-12",
+    "authors": "Catherine Asher, Brian Jacob & Chihiro Tanigawa",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-9baab2f4",
+    "title": "Dissecting Treasury Market Resilience",
+    "url": "https://www.nber.org/papers/w36161",
+    "description": "How resilient is the U.S. Treasury market to foreign selling, inflation, and quantitative tightening? We answer this question by embedding an empirically estimated sector-level Treasury demand system in a forward-looking equilibrium model with risk-averse arbitrageurs who price expected future...",
+    "date": "2026-12",
+    "authors": "Kristy A. E. Jansen, Wenhao Li & Lukas Schmid",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-821a7284",
+    "title": "Differential Impacts of Medicare, Medicaid, and Private Health Insurance",
+    "url": "https://www.nber.org/papers/w36150",
+    "description": "Health insurance can affect both how much care patients receive and what that care costs, but causal evidence comparing major coverage sources is limited. Using linked administrative health care data from Colorado, this paper estimates the effects of Medicare relative to private insurance and...",
+    "date": "2026-12",
+    "authors": "Marcus Dillender",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-9d50f564",
+    "title": "Who Benefits from U.S. Permitting Reform?",
+    "url": "https://www.nber.org/papers/w36147",
+    "description": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) aims to accelerate U.S. energy infrastructure through sweeping reforms to federal permitting. The breadth and complexity of these reforms make their net energy and climate con-sequences difficult to assess. This study estimates...",
+    "date": "2026-12",
+    "authors": "Kyle C. Meng & Ivan Rudik",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-33d23718",
+    "title": "On the Sharing of New Knowledge through Academic Journals",
+    "url": "https://www.nber.org/papers/w36148",
+    "description": "New ideas come from combining existing ones, so growth depends on whether knowledge reaches those who can use it. We use citation networks for two million articles in six disciplines (economics, physics, mathematics, political science, sociology and psychology) over 19702022 to study the role of...",
+    "date": "2026-12",
+    "authors": "Lorenzo Ductor, Marcel Fafchamps, Sanjeev Goyal & Fulin Guo",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-e87858f5",
+    "title": "Decision Assistance and Steering in Health Insurance",
+    "url": "https://www.nber.org/papers/w36149",
+    "description": "In many markets, consumers rely on an agent or some other intermediary to aid in decision making. The influence of such agents on consumer decisions, and the firm's influence on the behaviors of its agents, have important implications for the efficiency of these markets. In this paper, we study the...",
+    "date": "2026-12",
+    "authors": "Ian McCarthy & Evan Saltzman",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-8ef1b896",
+    "title": "The Age of Unrealized Uncertainty",
+    "url": "https://www.nber.org/papers/w36151",
+    "description": "Statistical uncertainty measures, estimated from the volatility of realized forecast errors, are silent on how decision-makers perceive uncertainty. News-based measures, by contrast, are by construction measures of human perception. We document that, since the global financial crisis, news-based...",
+    "date": "2026-12",
+    "authors": "Francesco Bianchi, Sydney C. Ludvigson, Sai Ma & Zhi Quan (Bill) Shu",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-72664899",
+    "title": "The Interpersonal Transmission of Bias in Expert Judgement: Theory and Evidence",
+    "url": "https://www.nber.org/papers/w36152",
+    "description": "We examine how bias can spread in settings where panels exercise expert judgment, even when institutions and rules are designed to limit its impact. Motivated by the empirical context of international ski jumping, we study a model where judges balance in-group (national) favoritism against a cost of...",
+    "date": "2026-12",
+    "authors": "Filipe R. Campante & Davin Chor",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-7789c3fa",
+    "title": "Conduct in U.S. Labor Markets",
+    "url": "https://www.nber.org/papers/w36153",
+    "description": "A consensus has emerged that many labor markets are not perfectly competitive. What assumption replaces perfect competition? We develop a scalable framework for testing which labor market conduct best fits the data. Our approach distinguishes among perfect competition, monopsonistic competition,...",
+    "date": "2026-12",
+    "authors": "Michael Rubens, Bradley Setzler & Chen Yeh",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-ef8778ed",
+    "title": "Walking Out: The Lasting Consequences of Student-Led School Shutdowns",
+    "url": "https://www.nber.org/papers/w36155",
+    "description": "Student-led school shutdowns recur around the world, from Chile in 2011 to France in 2026, when high school students blockaded hundreds of schools. Yet the evidence on the impact of lost schooling comes from disruptions imposed on students, such as teacher strikes or weather closures. We study the...",
+    "date": "2026-12",
+    "authors": "Catalina Morales Lema, Cristina Riquelme & Sergio S. Urzúa",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-f4ca3340",
+    "title": "Tax Time: The Price Effects of Synchronized Transfers",
+    "url": "https://www.nber.org/papers/w36154",
+    "description": "Government transfers may increase equilibrium prices when recipients spend them simultaneously in markets with costly supply adjustment. Using 6.2 million wholesale used-vehicle transactions, we estimate a FebruaryApril price premium of 4%, reaching 68% for older vehicles. Exploiting exogenous...",
+    "date": "2026-12",
+    "authors": "Erich Muehlegger & David S. Rapson",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-ff82b6df",
+    "title": "Artificial Intelligence and the Brave New World in Finance",
+    "url": "https://www.nber.org/papers/w36164",
+    "description": "Economics assumes that even when people know different things, they have a common understanding and hence can describe the world to one another in a shared language. Trust in the understanding of experts, extended by institutions, gives each person access to a broader societal understanding. Society...",
+    "date": "2026-12",
+    "authors": "Markus K. Brunnermeier",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-6229a312",
+    "title": "Optimal (Un)Conventional Monetary Policy",
+    "url": "https://www.nber.org/papers/w36165",
+    "description": "We study analytically the optimal joint interest rate and central bank balance sheet policies in a macro model with financial sector, sticky prices, aggregate and idiosyncratic risk. The optimal policy mix ensures (i) efficient paths of aggregate output and consumption, and (ii) efficient...",
+    "date": "2026-12",
+    "authors": "Andrey Alexandrov & Markus K. Brunnermeier",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-a8e3d741",
+    "title": "Where the Young Learn: AI and the Pipeline of Experts",
+    "url": "https://www.nber.org/papers/w36166",
+    "description": "A common concern is that artificial intelligence displaces the junior work through which young workers become experts. We show that, in a model of vintage human capital in which experience is specific to a technology and acquired only by doing junior work, and in which AI changes where the young...",
+    "date": "2026-12",
+    "authors": "Fernando E. Alvarez, Francisco J. Buera & Nicholas Trachter",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-0f881f50",
+    "title": "Regulatory Capability and FinTech Innovation",
+    "url": "https://www.nber.org/papers/w36162",
+    "description": "We show how regulatory expertise and funding shape innovation arising from disruptive technologies. Firms choose whether to invest in innovation, while regulators allocate resources into learning about new technologies. Regulators expertise and funding can reinforce each other in producing...",
+    "date": "2026-12",
+    "authors": "Murillo Campello, Lin William Cong & Diemo Dietrich",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-5348411b",
+    "title": "Measuring Hidden Inter-dependence: A Conceptual Framework and an Application to US-China Linkages",
+    "url": "https://www.nber.org/papers/w36163",
+    "description": "Measuring Hidden Inter-dependence: A Conceptual Framework and an Application to US-China Linkages",
+    "date": "2026-12",
+    "authors": "Kun Cai, Zhi Wang, Shang-Jin Wei & Kunfu Zhu",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
     "id": "nber-7e4564fa",
     "title": "Fixed/Floating Interest Rate Parity",
     "url": "https://www.nber.org/papers/w35977",
