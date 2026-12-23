@@ -1,5 +1,31 @@
 [
   {
+    "id": "adb-00133be4",
+    "title": "Productive Assets and Economic Inclusion: Experimental Evidence from the Graduation Approach in Urban Mongolia",
+    "url": "https://www.adb.org/publications/productive-assets-economic-inclusion-mongolia",
+    "description": "This paper presents results from an impact evaluation of an urban economic inclusion pilot of the Graduation Approach in Ulaanbaatar, Mongolia.",
+    "date": "2026-12-21",
+    "source": "ADB",
+    "tags": [
+      "economics",
+      "development"
+    ],
+    "featured": false
+  },
+  {
+    "id": "adb-e0f11233",
+    "title": "Exports and Structural Transformation Dynamics in Developing Asia",
+    "url": "https://www.adb.org/publications/exports-structural-transformation-dynamics-developing-asia",
+    "description": "Although path dependency represents a dominant feature of structural change, developing Asian economies exhibit a higher propensity toward path-departing diversification compared to other country groups, with a relatively restrained product vulnerability.",
+    "date": "2026-12-21",
+    "source": "ADB",
+    "tags": [
+      "economics",
+      "development"
+    ],
+    "featured": false
+  },
+  {
     "id": "adb-5e2c6e5f",
     "title": "Ocean Warming and the Spatial Reallocation of Industrial Fishing",
     "url": "https://www.adb.org/publications/ocean-warming-spatial-reallocation-industrial-fishing",
@@ -226,32 +252,6 @@
     "url": "https://www.adb.org/publications/teflon-capitalism-geopolitical-risk-investment-funds",
     "description": "This paper examines the resilience of stock markets to geopolitical risk.",
     "date": "2026-10-14",
-    "source": "ADB",
-    "tags": [
-      "economics",
-      "development"
-    ],
-    "featured": false
-  },
-  {
-    "id": "adb-24bc9791",
-    "title": "Assessing Financial Preparedness in Old Age in Asia: Evidence from the Republic of Korea",
-    "url": "https://www.adb.org/publications/financial-preparedness-old-age-asia-republic-korea",
-    "description": "This paper assesses financial preparedness for old age in the Republic of Korea by comparing expected retirement resources—including public pensions, family transfers, assets, and post-retirement earnings—with target consumption needs.",
-    "date": "2026-09-23",
-    "source": "ADB",
-    "tags": [
-      "economics",
-      "development"
-    ],
-    "featured": false
-  },
-  {
-    "id": "adb-e6bd6a27",
-    "title": "Better Technology, Worse Motivation: Generative Artificial Intelligence’s Mediocrity Trap",
-    "url": "https://www.adb.org/publications/better-technology-worse-motivation",
-    "description": "This paper examines how generative artificial intelligence (AI) affects both productivity and motivation in creative work.",
-    "date": "2026-09-17",
     "source": "ADB",
     "tags": [
       "economics",
