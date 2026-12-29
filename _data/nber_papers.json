@@ -1066,6 +1066,539 @@
     ]
   },
   {
+    "id": "nber-7157cdfc",
+    "title": "Multinational Production and Trade Policy",
+    "url": "https://www.nber.org/papers/w36190",
+    "description": "Multinational enterprises (MNEs) can respond to tariffs in ways standard optimal-tariff theory ignores. We find that after the 20182019 tariffs, MNEs cut imports from affected countries more than other firms and lowered their related-party prices more than arms-length prices, suggesting transfer...",
+    "date": "2026-12",
+    "authors": "Agustin Gutierrez, Sebastian Heise, Nicolo Rizzotti & Felix Tintelnot",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-c3154524",
+    "title": "Intergenerational Correlation in Mortality: The Role of Chronic Conditions",
+    "url": "https://www.nber.org/papers/w36174",
+    "description": "We study how the intergenerational transmission of chronic conditions contributes to the correlation in mortality between parents and children. Using comprehensive administrative claims data linked across generations from Israels largest healthcare system, we first estimate the elevation in...",
+    "date": "2026-12",
+    "authors": "Dan Zeltzer, Liran Einav, Joseph Rashba, Nicholas Scott-Hearn & Ran D. Balicer",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-d6e7fe39",
+    "title": "AI for Scientific Discovery: How Researchers Use Claude",
+    "url": "https://www.nber.org/papers/w36184",
+    "description": "Artificial intelligence is reshaping scientific discovery. This paper studies how scientists use AI, drawing on 207,000 research sessions on Claude and Claude Code analyzed with privacy-preserving methods and supplemented with a survey of 528 scientists. We document heterogeneity in Claude usage...",
+    "date": "2026-12",
+    "authors": "Johannes Hermle, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim N. Massenkoff & Peter McCrory",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-25ed5e5c",
+    "title": "Lottery-Based Estimates of the Effects of Denver Public Schools’ Preschool",
+    "url": "https://www.nber.org/papers/w36178",
+    "description": "We use admissions lotteries in Denver Public Schools centralized enrollment system to estimate the effects of public preschool on early skills, later achievement, and behavior. Our sample includes over 12,000 randomized applicants to Denvers 3-K and 4-K programs from 2012 to 2020. 3-K attendance...",
+    "date": "2026-12",
+    "authors": "Parag A. Pathak & Anand V. Shah",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-887a56af",
+    "title": "When to Raise and What to Sell: Evidence and Disagreement in Venture Finance",
+    "url": "https://www.nber.org/papers/w36185",
+    "description": "When should a founder stop gathering evidence and raise money, and what should they sell? I study a founder who runs a pilot in front of investors and chooses when to seek funding and what shares to offer. If both sides agree on the venture's chances, the founder finishes the pilot and is...",
+    "date": "2026-12",
+    "authors": "Joshua S. Gans",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-28a7d775",
+    "title": "In Search of Geoeconomic Payoffs",
+    "url": "https://www.nber.org/papers/w36168",
+    "description": "We estimate and quantify the geoeconomic payoffs of foreign aid during the Cold War period (1962-1989). Using aid flows from 26 donor countries including newly digitized data for the Soviet Union and China, we find that higher bilateral aid significantly raises exports from the donor to the...",
+    "date": "2026-12",
+    "authors": "Andrei A. Levchenko, Nitya Pandalai-Nayar & Henry Young",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-ef2db8fd",
+    "title": "The Limits of AI Trading",
+    "url": "https://www.nber.org/papers/w36170",
+    "description": "We study competitive financial markets in which AI traders learn from realized profits through Q-learning, while human traders use level-k reasoning to infer how prices form. We establish algorithmic herding among AI traders with different learning rates and exploration intensities. Although their...",
+    "date": "2026-12",
+    "authors": "Winston Wei Dou, Itay Goldstein, Zigang Li & Liyan Yang",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-b3fbd3ac",
+    "title": "When Does AI's Bitter Lesson Hold?",
+    "url": "https://www.nber.org/papers/w36172",
+    "description": "Sutton's bitter lesson holds that built-in knowledge helps AI at first but later hinders it. We ask when. Expert rules work in ordinary contexts but can err in rare ones; when a rare context changes which signals matter, dropping the rule and learning its decision fixes the errors. Keeping it caps...",
+    "date": "2026-12",
+    "authors": "Joshua S. Gans",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-ea7ccebe",
+    "title": "Human Decisions and Machine Predictions in Multistage Systems",
+    "url": "https://www.nber.org/papers/w36173",
+    "description": "We develop a framework to study how algorithms can improve decision-making in multistage systems, where cases pass through successive stages of human review before a final decision is made. We apply our framework to the child protective services (CPS) system, where hotline screeners decide whether...",
+    "date": "2026-12",
+    "authors": "E. Jason Baron, Will S. Dobbie, Richard Lombardo, Ashesh Rambachan & Joseph P. Ryan",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-01fe06ed",
+    "title": "International Currency Competition",
+    "url": "https://www.nber.org/papers/w36175",
+    "description": "We study how countries compete to become an international safe asset provider. In our model, governments borrow from a common pool of investors and can build a reputation as safe issuers by forgoing ex post expropriation. Competition lowers the exorbitant privilege that high reputation earns and so...",
+    "date": "2026-12",
+    "authors": "Christopher Clayton, Amanda Dos Santos, Matteo Maggiori & Jesse Schreger",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-49bfa4a8",
+    "title": "The Missing Covariance: Perceived Consumption Risk and Household Portfolio Choice",
+    "url": "https://www.nber.org/papers/w36176",
+    "description": "The Missing Covariance: Perceived Consumption Risk and Household Portfolio Choice",
+    "date": "2026-12",
+    "authors": "Olivier Coibion, Yuriy Gorodnichenko, Kiyea Jin & Michael Weber",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-c1192491",
+    "title": "What Do Certifications Certify?",
+    "url": "https://www.nber.org/papers/w36177",
+    "description": "Professional certifications are often viewed as a way to reduce information asymmetries without restricting entry into a profession. We study what happens when the market for certifications is itself subject to information frictions. In the U.S. financial advisory industry, more than 200...",
+    "date": "2026-12",
+    "authors": "Mark L. Egan, Gregor Matvos, Amit Seru & Hanbin Yang",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-89e9f7a3",
+    "title": "Production Networks as Risk-Allocation Technologies: Static Neutrality and Dynamic Non-Neutrality",
+    "url": "https://www.nber.org/papers/w36186",
+    "description": "Production Networks as Risk-Allocation Technologies: Static Neutrality and Dynamic Non-Neutrality",
+    "date": "2026-12",
+    "authors": "Andre Victor D. Luduvice, Eugenio I. Rojas & Felipe Saffie",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-9f200e51",
+    "title": "Double Duty: A Subsidy Design for Quality Promotion and Price Discipline",
+    "url": "https://www.nber.org/papers/w36179",
+    "description": "This paper studies how the design of quality-linked subsidies shapes firm incentives in both quality choices and pricing decisions. We examine a major reform in Medicare Advantage that links subsidies to quality through two distinct policy parameters. We develop and estimate a structural model of...",
+    "date": "2026-12",
+    "authors": "Colleen Carey, Ying Fan & Yiyi Zhou",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-840d2814",
+    "title": "Data-Center Backlash and Political Risk to the AI Build-Out",
+    "url": "https://www.nber.org/papers/w36180",
+    "description": "Community opposition to data centers poses political risk to the AI build-out. Where county boards decide land use, we compare members electoral prospects with other county officials, in matched counties with and without 20242025 data-center proposals, across two election cycles using county-by...",
+    "date": "2026-12",
+    "authors": "Junho Choi & Harrison Hong",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-5720e1d4",
+    "title": "Investment Tournaments",
+    "url": "https://www.nber.org/papers/w36195",
+    "description": "The infrastructure of transformational technologies, such as fiber-optic networks and AI computing capacity, tends to be built in waves. We model this investment as a tournament. Firms build capital to raise their chance of winning and to operate if they do. Moreover, the capital can be reallocated...",
+    "date": "2026-12",
+    "authors": "Efraim Benmelech, Nicolas Crouzet & Janice C. Eberly",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-c76ed353",
+    "title": "The Economics of Adolescence - A Changing Critical Period",
+    "url": "https://www.nber.org/papers/w36181",
+    "description": "Adolescence is a period of rapid biological, cognitive, and social changes, with important implications for human capital formation, intergenerational inequality, and public policy. We discuss our current understanding of the changes during this critical period, and provide some novel evidence on...",
+    "date": "2026-12",
+    "authors": "Adriana Lleras-Muney, Tauhidur Rahman & Carson Zhang",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-2fe3edea",
+    "title": "The Macroeconomic Effects of a Crypto Winter",
+    "url": "https://www.nber.org/papers/w36167",
+    "description": "The cryptocurrency market reached $4.31 trillion in total market capitalization in October 2025, about 14 percent of US GDP, and by December 2026 Bitcoin had lost almost 70 percent of its peak value. We quantify the macroeconomic impact of a 70 percent decline in the price of Bitcoin and the...",
+    "date": "2026-12",
+    "authors": "Francesco Bianchi, Guillermo Ordoñez & David E. Rappoport",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-7a996c67",
+    "title": "Strategic Vulnerability and Optimal Tariffs: Theory and Evidence on De-risking",
+    "url": "https://www.nber.org/papers/w36182",
+    "description": "We develop a theory of optimal tariffs based on strategic risk, defined as the risk that a foreign supplier restricts exports in response to the importers dependence on it. Our framework rationalizes tariffs as a policy instrument for reducing excessive dependence on a single, potentially...",
+    "date": "2026-12",
+    "authors": "Ahmad Lashkaripour & Ina Simonovska",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-3e53e760",
+    "title": "Beyond Stars: A Bayesian Shapley Framework for Model Comparison with an Application to the Phillips Curve",
+    "url": "https://www.nber.org/papers/w36183",
+    "description": "Beyond Stars: A Bayesian Shapley Framework for Model Comparison with an Application to the Phillips Curve",
+    "date": "2026-12",
+    "authors": "David Rapach & Tao Zha",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-52d568db",
+    "title": "Financial Liberalizations, Booms, and Crashes",
+    "url": "https://www.nber.org/papers/w36187",
+    "description": "Financial liberalization can stimulate growth but also fuel credit booms that end in crisis. We construct a new database of banking regulation policies for 18 advanced economies since World War II and isolate liberalizations that directly relax credit-supply constraints. Credit-supply...",
+    "date": "2026-12",
+    "authors": "Maximilian Grimm, Moritz Schularick & Emil Verner",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-763aa360",
+    "title": "Pricing Off Accounting Costs",
+    "url": "https://www.nber.org/papers/w36188",
+    "description": "When costs change, firms often report waiting to update prices until inventory acquired at the old cost is exhausted. This behavior is at odds with standard models, in which historical purchase costs are sunk and desired prices follow current replacement costs. We propose that this behavior arises...",
+    "date": "2026-12",
+    "authors": "Michel Gutmann & Kunal Sangani",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-55c488d7",
+    "title": "Fertility and Growth: Past, Present, and Future",
+    "url": "https://www.nber.org/papers/w36189",
+    "description": "Why did economists once see high birth rates as an obstacle to development and now worry that low birth rates threaten prosperity? The reversal tracks three themes that research on fertility and economic growth has emphasized over time. Early work focused on the demographic transition, in which...",
+    "date": "2026-12",
+    "authors": "Minki Kim, Michèle Tertilt & Tom Vogl",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-7b818427",
+    "title": "Dynamically Aligned Workforce Grant Aid for Postsecondary Education",
+    "url": "https://www.nber.org/papers/w36192",
+    "description": "Many states have introduced workforce aligned grant aid policies with an explicit focus on providing financial aid for postsecondary programs that prepare students for employment in fields that address state workforce needs. These policies seek to create close, explicit ties to specific local...",
+    "date": "2026-12",
+    "authors": "Rajeev Darolia, Chuanyi Guo, Kangwook Noh, Emily Wilcox Walls & Ron Zimmer",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-2d0d8c07",
+    "title": "Challenging Core Assumptions of International Trade Modeling: Income and Substitution Elasticities, Choke Prices and Incomes",
+    "url": "https://www.nber.org/papers/w36191",
+    "description": "Challenging Core Assumptions of International Trade Modeling: Income and Substitution Elasticities, Choke Prices and Incomes",
+    "date": "2026-12",
+    "authors": "James R. Markusen",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-e242c798",
+    "title": "Financial Statement Analysis",
+    "url": "https://www.nber.org/papers/w36193",
+    "description": "Sell-side analysts value stocks by capitalizing a short-term forecast at a reasonable recent multiple. We write down a formal model of both inputs, which reproduces the calculations printed in individual reports to the cent. Analysts build their short-term forecast using financial statement analysis...",
+    "date": "2026-12",
+    "authors": "Itzhak Ben-David & Alex Chinco",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-0c6eaa39",
+    "title": "A Demand-side Theory of Debt Intolerance",
+    "url": "https://www.nber.org/papers/w36194",
+    "description": "We propose a demand-side theory of sovereign debt intolerance to explain why richer countries sustain higher debt-to-GDP ratios at lower spreads. We build a two-sector model of sovereign default in which rising income levels shift household spending towards non-tradable goods and raise their...",
+    "date": "2026-12",
+    "authors": "Caio O. Dantas, Eugenio I. Rojas, Felipe Saffie & César Sosa-Padilla",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-a9dab791",
+    "title": "The Spatial Distribution of Markups",
+    "url": "https://www.nber.org/papers/w36196",
+    "description": "How much does the geographic segmentation of the US economy matter for competition and market power? We answer this question using a quantitative spatial model with multi-establishment firms, oligopolistic competition, and endogenously variable markups, calibrated to match US manufacturing data...",
+    "date": "2026-12",
+    "authors": "Jonathan Becker, Chris Edmond, Virgiliu Midrigan & Daniel Xu",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-2f3f524c",
+    "title": "Justifying Policies with Models: The Role of Fit",
+    "url": "https://www.nber.org/papers/w36197",
+    "description": "Political candidates justify policies with different interpretations of public data (models). We generalize this setting to a game between two `advisors' with opposing interests, each of whom proposes a model and an action. When the available data cannot rule out either model, a decision-maker...",
+    "date": "2026-12",
+    "authors": "Chad W. Kendall, Pascal Nieder & Jakob Weber",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-c7fd65a1",
+    "title": "Age Sets, Accountability, and the Balance of Power: Evidence from Villages in Rural Congo",
+    "url": "https://www.nber.org/papers/w36198",
+    "description": "Age Sets, Accountability, and the Balance of Power: Evidence from Villages in Rural Congo",
+    "date": "2026-12",
+    "authors": "Sara Lowes, Eduardo Montero, Nathan Nunn & James A. Robinson",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-ed70e6e7",
+    "title": "Systemic Risk in Financial Networks Revisited: Debt Dilution as a Backdoor Bail-in",
+    "url": "https://www.nber.org/papers/w36199",
+    "description": "Systemic Risk in Financial Networks Revisited: Debt Dilution as a Backdoor Bail-in",
+    "date": "2026-12",
+    "authors": "Jason R. Donaldson, Giorgia Piacentino & Xiaobo Yu",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-37707b36",
+    "title": "Wealth Dynamics Without Stationarity: U.S. Inequality and the Racial Gap",
+    "url": "https://www.nber.org/papers/w36200",
+    "description": "We estimate a macroeconomic model of wealth dynamics driven by stochastic earnings, differential savings, and capital income risk without imposing any stationarity assumption. Taking the 1962 U.S. wealth distribution as the initial condition, we match the models transitional dynamics to the...",
+    "date": "2026-12",
+    "authors": "Jess Benhabib, Alberto Bisin & Mi Luo",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-a52c2a30",
+    "title": "When Speed Becomes a Target: Deadlines, Disclosure, and Outcomes in Judicial Foreclosure Auctions",
+    "url": "https://www.nber.org/papers/w36201",
+    "description": "When Speed Becomes a Target: Deadlines, Disclosure, and Outcomes in Judicial Foreclosure Auctions",
+    "date": "2026-12",
+    "authors": "Jane Yi Jiang, Ginger Zhe Jin & Qiyao Zhou",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-bcf32fe0",
+    "title": "Breaking with Shareholder Primacy: VC Investment in PBCs",
+    "url": "https://www.nber.org/papers/w36202",
+    "description": "This paper studies venture capital (VC) investments in public benefit corporations (PBCs), a novel Delaware corporate form that formally embeds public-benefit objectives alongside shareholders' pecuniary interests. Using newly assembled data on all Delaware PBCs, we find that PBCs raise VC funding...",
+    "date": "2026-12",
+    "authors": "Jun Chen & Filippo Mezzanotti",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-69f761d1",
+    "title": "Doing Regression Discontinuity Designs",
+    "url": "https://www.nber.org/papers/w36203",
+    "description": "Regression discontinuity (RD) research designs have blossomed since the turn of the century, while new methodological research answers theoretical questions raised by these designs. At their most compelling, RD designs have the awesome causality-revealing power of a randomized controlled trial. But...",
+    "date": "2026-12",
+    "authors": "Alberto Abadie, Joshua Angrist, Brigham Frandsen & Jörn-Steffen Pischke",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-438c9162",
+    "title": "Going for Broker? Intermediation in Health Insurance Markets",
+    "url": "https://www.nber.org/papers/w36206",
+    "description": "We study the welfare effects of intermediation, highlighting the trade-off between agency distortions and upstream competition. We compile a novel database of contracting relationships between employers, brokers, and health insurers in the New York State employer-sponsored insurance market....",
+    "date": "2026-12",
+    "authors": "Anran Li, Tong Liu, Anthony T. Lo Sasso & Nicholas Tilipman",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-1eb3bd0f",
+    "title": "Firm Sourcing After a Border Closure: Evidence from Rwanda-Uganda",
+    "url": "https://www.nber.org/papers/w36207",
+    "description": "The 20192022 RwandaUganda border closure cut off a major sourcing origin for Rwandan importers. Using linked customs and VAT records, we find surviving exposed Rwandan firms show fast substitution toward Tanzania. For a fully exposed firm, one that sourced all its 201315 imports from Uganda, the...",
+    "date": "2026-12",
+    "authors": "Andrew B. Bernard, Arnaud Dyevre & John Spray",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-6ef08434",
+    "title": "Commodity Prices and Volatility in Response to Anticipated Climate Change",
+    "url": "https://www.nber.org/papers/w36204",
+    "description": "Climate change is projected to make crop yields more volatile, raising concerns about food price stability. To assess how much of this increased production volatility competitive storage can absorb, we combine global yield projections for four staple crops from 29 climate models with a storage model...",
+    "date": "2026-12",
+    "authors": "Roberto Zuniga, A. Nam Tran, Wolfram Schlenker & Michael J. Roberts",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-e8581800",
+    "title": "The Price of Luck: Cultural Superstitions and Price Setting",
+    "url": "https://www.nber.org/papers/w36205",
+    "description": "Using data from online shopping platforms in China, the United States, and the United Kingdom, we explore how price digits affect price-setting behavior. The estimates for the Chinese sample reveal novel evidence of superstitious price-setting. Chinese sellers frequently use the lucky number 8 in...",
+    "date": "2026-12",
+    "authors": "Yuriy Gorodnichenko, Oleksandr Talavera & Zhuangchen Wu",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-7b3fe3c7",
+    "title": "Revisiting Results on Historical Immigrant Assimilation and Mobility with New Data and Linking Algorithms",
+    "url": "https://www.nber.org/papers/w36208",
+    "description": "Revisiting Results on Historical Immigrant Assimilation and Mobility with New Data and Linking Algorithms",
+    "date": "2026-12",
+    "authors": "Ran Abramitzky, Leah Platt Boustan, Katherine Eriksson & Mi Liu",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "nber-a07d2c91",
+    "title": "Designing Electric Vehicle Subsidies for Equity and Efficiency",
+    "url": "https://www.nber.org/papers/w36209",
+    "description": "Electric vehicle (EV) subsidies have been a central part of global clean energy policy but have raised concerns about regressivity. We evaluate equity-focused EV subsidy designsbuyer income limits, price limits, and used EV subsidiesas implemented in many countries, including through the U.S....",
+    "date": "2026-12",
+    "authors": "Hunt Allcott, Levi Kiefer, Hyuk-Soo Kwon & Tess Snyder",
+    "series": "NBER Working Papers",
+    "source": "NBER",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
     "id": "nber-7e4564fa",
     "title": "Fixed/Floating Interest Rate Parity",
     "url": "https://www.nber.org/papers/w35977",
