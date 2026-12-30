@@ -20,6 +20,16 @@
     "faculty_slug": "david-h-autor"
   },
   {
+    "title": "Lost in Translation: Central Bank Projections and Financial Conditions",
+    "authors": "Ricardo J. CaballeroAlp Simsek",
+    "date": "December 2026",
+    "year": 2026,
+    "month": 12,
+    "pdf_url": "https://economics.mit.edu/sites/default/files/2026-12/LostInTranslation_Public.pdf",
+    "faculty": "Ricardo Caballero",
+    "faculty_slug": "ricardo-caballero"
+  },
+  {
     "title": "Synthetic Control: An Exact Geometric Formulation",
     "authors": "Alberto Abadie and Yucheng Shang",
     "date": "October 2026",
@@ -65,7 +75,7 @@
     "date": "August 2026",
     "year": 2026,
     "month": 8,
-    "pdf_url": "https://economics.mit.edu/sites/default/files/2026-11/speculative_growth_AI_public_2.pdf",
+    "pdf_url": "https://economics.mit.edu/sites/default/files/2026-12/speculative_growth_AI_public.pdf",
     "faculty": "Ricardo Caballero",
     "faculty_slug": "ricardo-caballero"
   },
